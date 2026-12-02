@@ -1,5 +1,7 @@
 import React from 'react'
 import PageBanner from '../components/PageBanner'
+import AboutUspage from '../components/aboutus/AboutUspage'
+
 
 const AboutUs = () => {
   return (
@@ -8,9 +10,9 @@ const AboutUs = () => {
         <PageBanner
         title="About Us" 
         subtitle="Your Destination for Unforgettable Movie Experiences."
-        backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1eyivkuD2J3GT9E4W_1wQivmmsHhUDxY-zBIrvrvXLg&s=10"
+        backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcPE8fUIR_Z2lbbvN5yGV4FdBHnAomnJj7FBhKmNmvlQ&s=10"
         />
-        
+      <AboutUspage />
         </div>
   )
 }

@@ -3,8 +3,8 @@ import { BrowserRouter , Routes , Route } from 'react-router-dom'
 import Home from './pages/Home'
 import Header from './components/Header'
 import Footer from './components/Footer'
-import NowShowingpage from './pages/NowShowingpage'
-import ComingSoonpage from './pages/ComingSoonpage'
+
+
 import AboutUs from './pages/AboutUs'
 import AllVehicles from './pages/AllVehicles'
 import Booking from './pages/Booking'
@@ -29,6 +29,7 @@ import Sedans from './pages/Sedans'
 import ServiceParts from './pages/ServiceParts'
 import SUVsWagons from './pages/SUVsWagons'
 import Warranty from './pages/Warranty'
+import Services from './pages/Services'
 
 
 const App = () => {
@@ -37,8 +38,6 @@ const App = () => {
     <Header/>
     <Routes>
 <Route  path='/' element={<Home />} />
-<Route  path='/nowshowing' element={<NowShowingpage />} />
-<Route  path='/comingsoon' element={<ComingSoonpage/>} />
 <Route  path='/aboutus' element={<AboutUs/>} />
 <Route  path='/allvehicles' element={<AllVehicles/>} />
 <Route  path='/booking' element={<Booking/>} />
@@ -61,6 +60,7 @@ const App = () => {
 <Route  path='/pressmedia' element={<PressMedia/>} />
 <Route  path='/sedans' element={<Sedans/>} />
 <Route  path='/serviceparts' element={<ServiceParts/>} />
+<Route  path='/services' element={<Services/>} />
 <Route  path='/suvswagons' element={<SUVsWagons/>} />
 <Route  path='/warranty' element={<Warranty/>} />
 

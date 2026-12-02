@@ -45,7 +45,7 @@ customer experiences.</p>
         </Col>
         <Col><h5>OWNERS</h5>
         <Nav>
-        <Nav.Link href="/ownersupport">Owner Support</Nav.Link>
+       
         <Nav.Link href="/serviceparts">Service&Parts</Nav.Link>
         <Nav.Link href="/warranty">Warranty</Nav.Link>
         <Nav.Link href="/maintenance">Maintenance</Nav.Link>
@@ -59,7 +59,7 @@ customer experiences.</p>
         <Nav>
         <Nav.Link href="/ourstory">Our Story</Nav.Link>
         <Nav.Link href="/careers">Careers</Nav.Link>
-        <Nav.Link href="/pressmedia">Press&Media</Nav.Link>
+        
      
         <Nav.Link href="/contactus">Contact Us</Nav.Link>
     
@@ -70,10 +70,10 @@ customer experiences.</p>
          <Col><h5>FOLLOW</h5>
         <Nav>
         <Nav.Link href="https://www.facebook.com" target='_blank'>Facebook</Nav.Link>
-        <Nav.Link href="/Booking">Instagram</Nav.Link>
-        <Nav.Link href="/Booking">Press&Media</Nav.Link>
-        <Nav.Link href="/Booking">X (twitter)</Nav.Link>
-        <Nav.Link href="/Booking">Youtube</Nav.Link>
+        <Nav.Link href="https://www.instagram.com/accounts/login" target='_blank'>Instagram</Nav.Link>
+  
+        <Nav.Link href="https://x.com/?lang=en" target='_blank'>X (twitter)</Nav.Link>
+        <Nav.Link href="https://www.youtube.com" target='_blank'>Youtube</Nav.Link>
         
     
         </Nav>
